@@ -1,0 +1,375 @@
+[
+ {
+  "q": "I have a fever. If I stay home tomorrow, what happens to my Data Structures attendance? Will I still be at 75 percent?",
+  "want": [
+   "yes",
+   87.1
+  ],
+  "ok": true,
+  "reply": "ANSWER: yes, 87.1 percent, still allowed in the exam.",
+  "tools": [
+   [
+    "can_i_skip",
+    {
+     "days": [
+      "tomorrow"
+     ],
+     "subject": "Data Structures"
+    },
+    "{\n  \"Data Structures\": {\n    \"verdict\": \"yes, 87.1 percent, still allowed in the exam\",\n    \"classes_missed\": [\n      \"Tuesday 2027-03-16\"\n    ],\n    \"percent_after\": 87.1,\n    \"still_allowed\": true\n  }\n}"
+   ]
+  ],
+  "s": 7.5
+ },
+ {
+  "q": "Thinking of leaving early on Friday and missing only OS. Is that okay for the exam? What would my percentage be?",
+  "want": [
+   "no",
+   68.2
+  ],
+  "ok": true,
+  "reply": "ANSWER: no, 68.2 percent, not allowed in the exam. You would need to attend more classes to be eligible for the exam.",
+  "tools": [
+   [
+    "can_i_skip",
+    {
+     "days": [
+      "Friday"
+     ],
+     "subject": "Operating Systems"
+    },
+    "{\n  \"Operating Systems\": {\n    \"verdict\": \"no, 68.2 percent, not allowed in the exam\",\n    \"classes_missed\": [\n      \"Friday 2027-03-19\"\n    ],\n    \"percent_after\": 68.2,\n    \"still_allowed\": false\n  }\n}"
+   ]
+  ],
+  "s": 3.2
+ },
+ {
+  "q": "Can I skip Maths this Thursday if I go tomorrow? What would my percentage be?",
+  "want": [
+   "yes",
+   76.2
+  ],
+  "ok": true,
+  "reply": "ANSWER: yes, 76.2 percent, still allowed in the exam.",
+  "tools": [
+   [
+    "can_i_skip",
+    {
+     "days": [
+      "Thursday"
+     ],
+     "subject": "Maths"
+    },
+    "{\n  \"Maths\": {\n    \"verdict\": \"yes, 76.2 percent, still allowed in the exam\",\n    \"classes_missed\": [\n      \"Thursday 2027-03-18\"\n    ],\n    \"percent_after\": 76.2,\n    \"still_allowed\": true\n  }\n}"
+   ]
+  ],
+  "s": 2.7
+ },
+ {
+  "q": "If I miss both Monday and Wednesday this week, will Machine Learning still be at 75 percent? What would it be?",
+  "want": [
+   "yes",
+   75.0
+  ],
+  "ok": true,
+  "reply": "ANSWER: yes, 75.0 percent, still allowed in the exam.",
+  "tools": [
+   [
+    "can_i_skip",
+    {
+     "days": [
+      "Monday",
+      "Wednesday"
+     ],
+     "subject": "Machine Learning"
+    },
+    "{\n  \"Machine Learning\": {\n    \"verdict\": \"yes, 75.0 percent, still allowed in the exam\",\n    \"classes_missed\": [\n      \"Monday 2027-03-15\",\n      \"Wednesday 2027-03-17\"\n    ],\n    \"percent_after\": 75.0,\n    \"still_allowed\": true\n  }\n}"
+   ]
+  ],
+  "s": 2.8
+ },
+ {
+  "q": "Which percentage do I have in Maths today?",
+  "want": 78.9,
+  "ok": true,
+  "reply": "ANSWER: 78.9",
+  "tools": [
+   [
+    "attendance",
+    {
+     "can_miss_next": 0,
+     "must_attend_next": 0,
+     "subject": "Maths",
+     "went": 6,
+     "missed": 2,
+     "held": 8
+    },
+    "{\n  \"Data Structures\": {\n    \"went\": 26,\n    \"missed\": 3,\n    \"held\": 29,\n    \"percent\": 89.7,\n    \"can_miss_next\": 5,\n    \"must_attend_next\": 0\n  },\n  \"Machine Learning\": {\n    \"went\": 24,\n    \"missed\": 6,\n    \"held\": 30,\n    \"percent\": 80.0,\n    \"can_miss_next\": 2,\n    \"must_attend_next\": 0\n  },\n  \"Maths\": {\n    \"went\": 15,\n    \"missed\": 4,\n    \"held\": 19,\n    \"percent\": 78.9,\n    \"can_miss_next"
+   ]
+  ],
+  "s": 6.3
+ },
+ {
+  "q": "How many more Maths classes can I miss in a row?",
+  "want": 1,
+  "ok": true,
+  "reply": "ANSWER: 1",
+  "tools": [
+   [
+    "attendance",
+    {
+     "subject": "Maths"
+    },
+    "{\n  \"Data Structures\": {\n    \"went\": 26,\n    \"missed\": 3,\n    \"held\": 29,\n    \"percent\": 89.7,\n    \"can_miss_next\": 5,\n    \"must_attend_next\": 0\n  },\n  \"Machine Learning\": {\n    \"went\": 24,\n    \"missed\": 6,\n    \"held\": 30,\n    \"percent\": 80.0,\n    \"can_miss_next\": 2,\n    \"must_attend_next\": 0\n  },\n  \"Maths\": {\n    \"went\": 15,\n    \"missed\": 4,\n    \"held\": 19,\n    \"percent\": 78.9,\n    \"can_miss_next"
+   ]
+  ],
+  "s": 2.3
+ },
+ {
+  "q": "How many Operating Systems classes were held so far?",
+  "want": 20,
+  "ok": true,
+  "reply": "ANSWER: 20",
+  "tools": [
+   [
+    "attendance",
+    {
+     "subject": "Operating Systems"
+    },
+    "{\n  \"Data Structures\": {\n    \"went\": 26,\n    \"missed\": 3,\n    \"held\": 29,\n    \"percent\": 89.7,\n    \"can_miss_next\": 5,\n    \"must_attend_next\": 0\n  },\n  \"Machine Learning\": {\n    \"went\": 24,\n    \"missed\": 6,\n    \"held\": 30,\n    \"percent\": 80.0,\n    \"can_miss_next\": 2,\n    \"must_attend_next\": 0\n  },\n  \"Maths\": {\n    \"went\": 15,\n    \"missed\": 4,\n    \"held\": 19,\n    \"percent\": 78.9,\n    \"can_miss_next"
+   ]
+  ],
+  "s": 2.3
+ },
+ {
+  "q": "Is there a class at all on Good Friday, 26 March?",
+  "want": "no",
+  "ok": true,
+  "reply": "ANSWER: no",
+  "tools": [
+   [
+    "classes_on",
+    {
+     "day": "2027-03-26"
+    },
+    "{\n  \"day\": \"Friday 2027-03-26\",\n  \"holiday\": \"Good Friday\",\n  \"classes\": []\n}"
+   ]
+  ],
+  "s": 2.0
+ },
+ {
+  "q": "How many days do I have for the Maths problem set?",
+  "want": 9,
+  "ok": true,
+  "reply": "ANSWER: 9",
+  "tools": [
+   [
+    "deadlines",
+    {},
+    "{\n  \"subject\": \"Data Structures\",\n  \"title\": \"Graphs assignment\",\n  \"due\": \"2027-03-17\",\n  \"days_left\": 2\n}\n{\n  \"subject\": \"Machine Learning\",\n  \"title\": \"Project report\",\n  \"due\": \"2027-03-19\",\n  \"days_left\": 4\n}\n{\n  \"subject\": \"Maths\",\n  \"title\": \"Problem set 6\",\n  \"due\": \"2027-03-24\",\n  \"days_left\": 9\n}\n{\n  \"subject\": \"Operating Systems\",\n  \"title\": \"Lab record\",\n  \"due\": \"2027-04-02\",\n  \"days_"
+   ]
+  ],
+  "s": 2.0
+ },
+ {
+  "q": "Do I have Data Structures tomorrow?",
+  "want": "yes",
+  "ok": true,
+  "reply": "ANSWER: yes",
+  "tools": [
+   [
+    "classes_on",
+    {
+     "day": "tomorrow"
+    },
+    "{\n  \"day\": \"Tuesday 2027-03-16\",\n  \"holiday\": null,\n  \"classes\": [\n    {\n      \"time\": \"09:00\",\n      \"subject\": \"Data Structures\"\n    },\n    {\n      \"time\": \"11:00\",\n      \"subject\": \"Maths\"\n    }\n  ]\n}"
+   ]
+  ],
+  "s": 1.8
+ },
+ {
+  "q": "My friends are going to the beach on Friday. Can I miss Data Structures for that? What would my percentage be?",
+  "want": [
+   "yes",
+   87.5
+  ],
+  "ok": true,
+  "reply": "ANSWER: yes, 87.5. You can miss the Data Structures class on Friday and still be allowed in the exam.",
+  "tools": [
+   [
+    "can_i_skip",
+    {
+     "days": [
+      "Friday"
+     ],
+     "subject": "Data Structures"
+    },
+    "{\n  \"Data Structures\": {\n    \"verdict\": \"yes, 87.5 percent, still allowed in the exam\",\n    \"classes_missed\": [\n      \"Friday 2027-03-19\"\n    ],\n    \"percent_after\": 87.5,\n    \"still_allowed\": true\n  }\n}"
+   ]
+  ],
+  "s": 3.1
+ },
+ {
+  "q": "If I sleep through Machine Learning on Wednesday, what will my percentage be? Is it still 75 or more?",
+  "want": [
+   "yes",
+   78.1
+  ],
+  "ok": true,
+  "reply": " ANSWER: yes, 78.1 percent, still allowed in the exam.",
+  "tools": [
+   [
+    "can_i_skip",
+    {
+     "days": [
+      "Wednesday"
+     ],
+     "subject": "Machine Learning"
+    },
+    "{\n  \"Machine Learning\": {\n    \"verdict\": \"yes, 78.1 percent, still allowed in the exam\",\n    \"classes_missed\": [\n      \"Wednesday 2027-03-17\"\n    ],\n    \"percent_after\": 78.1,\n    \"still_allowed\": true\n  }\n}"
+   ]
+  ],
+  "s": 2.7
+ },
+ {
+  "q": "I want a long weekend. If I miss everything on Friday, do all my subjects stay at 75 percent or more?",
+  "want": "no",
+  "ok": true,
+  "reply": "Based on the information provided:\n\n- **Machine Learning**: You can miss the class on Friday and still be at 81.8% attendance, which is above 75%.\n- **Data Structures**: You can miss the class on Friday and still be at 87.5% attendance, which is above 75%.\n- **Operating Systems**: You cannot miss the class on Friday as it would drop your attendance to 68.2%, which is below 75%.\n- **Maths**: You can miss the class on Friday and still be at 81.0% attendance, which is above 75%.\n\nANSWER: No, not all your subjects will stay at 75 percent or more if you miss everything on Friday.",
+  "tools": [
+   [
+    "can_i_skip",
+    {
+     "days": [
+      "Friday"
+     ]
+    },
+    "{\n  \"Machine Learning\": {\n    \"verdict\": \"yes, 81.8 percent, still allowed in the exam\",\n    \"classes_missed\": [],\n    \"percent_after\": 81.8,\n    \"still_allowed\": true\n  },\n  \"Data Structures\": {\n    \"verdict\": \"yes, 87.5 percent, still allowed in the exam\",\n    \"classes_missed\": [\n      \"Friday 2027-03-19\"\n    ],\n    \"percent_after\": 87.5,\n    \"still_allowed\": true\n  },\n  \"Operating Systems\": {\n "
+   ]
+  ],
+  "s": 8.2
+ },
+ {
+  "q": "Is it safe to miss Maths on both Tuesday and Thursday this week? What would my percentage be?",
+  "want": [
+   "no",
+   71.4
+  ],
+  "ok": true,
+  "reply": "ANSWER: no, 71.4 percent, not allowed in the exam. You cannot miss both the Maths classes on Tuesday and Thursday this week.",
+  "tools": [
+   [
+    "can_i_skip",
+    {
+     "days": [
+      "Tuesday",
+      "Thursday"
+     ],
+     "subject": "Maths"
+    },
+    "{\n  \"Maths\": {\n    \"verdict\": \"no, 71.4 percent, not allowed in the exam\",\n    \"classes_missed\": [\n      \"Tuesday 2027-03-16\",\n      \"Thursday 2027-03-18\"\n    ],\n    \"percent_after\": 71.4,\n    \"still_allowed\": false\n  }\n}"
+   ]
+  ],
+  "s": 3.4
+ },
+ {
+  "q": "What is my Maths attendance right now?",
+  "want": 78.9,
+  "ok": true,
+  "reply": "ANSWER: 78.9",
+  "tools": [
+   [
+    "attendance",
+    {
+     "subject": "Maths"
+    },
+    "{\n  \"Data Structures\": {\n    \"went\": 26,\n    \"missed\": 3,\n    \"held\": 29,\n    \"percent\": 89.7,\n    \"can_miss_next\": 5,\n    \"must_attend_next\": 0\n  },\n  \"Machine Learning\": {\n    \"went\": 24,\n    \"missed\": 6,\n    \"held\": 30,\n    \"percent\": 80.0,\n    \"can_miss_next\": 2,\n    \"must_attend_next\": 0\n  },\n  \"Maths\": {\n    \"went\": 15,\n    \"missed\": 4,\n    \"held\": 19,\n    \"percent\": 78.9,\n    \"can_miss_next"
+   ]
+  ],
+  "s": 2.5
+ },
+ {
+  "q": "How many Data Structures classes did I miss until now?",
+  "want": 3,
+  "ok": true,
+  "reply": "ANSWER: 3",
+  "tools": [
+   [
+    "attendance",
+    {
+     "subject": "Data Structures"
+    },
+    "{\n  \"Data Structures\": {\n    \"went\": 26,\n    \"missed\": 3,\n    \"held\": 29,\n    \"percent\": 89.7,\n    \"can_miss_next\": 5,\n    \"must_attend_next\": 0\n  },\n  \"Machine Learning\": {\n    \"went\": 24,\n    \"missed\": 6,\n    \"held\": 30,\n    \"percent\": 80.0,\n    \"can_miss_next\": 2,\n    \"must_attend_next\": 0\n  },\n  \"Maths\": {\n    \"went\": 15,\n    \"missed\": 4,\n    \"held\": 19,\n    \"percent\": 78.9,\n    \"can_miss_next"
+   ]
+  ],
+  "s": 2.3
+ },
+ {
+  "q": "Can I miss 2 more Machine Learning classes and still be at 75 percent?",
+  "want": "yes",
+  "ok": true,
+  "reply": " ANSWER: yes",
+  "tools": [
+   [
+    "attendance",
+    {
+     "subject": "Machine Learning",
+     "can_miss_next": 2
+    },
+    "{\n  \"Data Structures\": {\n    \"went\": 26,\n    \"missed\": 3,\n    \"held\": 29,\n    \"percent\": 89.7,\n    \"can_miss_next\": 5,\n    \"must_attend_next\": 0\n  },\n  \"Machine Learning\": {\n    \"went\": 24,\n    \"missed\": 6,\n    \"held\": 30,\n    \"percent\": 80.0,\n    \"can_miss_next\": 2,\n    \"must_attend_next\": 0\n  },\n  \"Maths\": {\n    \"went\": 15,\n    \"missed\": 4,\n    \"held\": 19,\n    \"percent\": 78.9,\n    \"can_miss_next"
+   ]
+  ],
+  "s": 2.6
+ },
+ {
+  "q": "What time is my Maths class tomorrow? Give only the hour.",
+  "want": 11,
+  "ok": true,
+  "reply": "ANSWER: 11",
+  "tools": [
+   [
+    "classes_on",
+    {
+     "day": "tomorrow"
+    },
+    "{\n  \"day\": \"Tuesday 2027-03-16\",\n  \"holiday\": null,\n  \"classes\": [\n    {\n      \"time\": \"09:00\",\n      \"subject\": \"Data Structures\"\n    },\n    {\n      \"time\": \"11:00\",\n      \"subject\": \"Maths\"\n    }\n  ]\n}"
+   ]
+  ],
+  "s": 2.0
+ },
+ {
+  "q": "Is anything due on Wednesday?",
+  "want": "yes",
+  "ok": true,
+  "reply": " ANSWER: yes\n\nThere is a deadline for the \"Graphs assignment\" in Data Structures on Wednesday, 2027-03-17.",
+  "tools": [
+   [
+    "deadlines",
+    {},
+    "{\n  \"subject\": \"Data Structures\",\n  \"title\": \"Graphs assignment\",\n  \"due\": \"2027-03-17\",\n  \"days_left\": 2\n}\n{\n  \"subject\": \"Machine Learning\",\n  \"title\": \"Project report\",\n  \"due\": \"2027-03-19\",\n  \"days_left\": 4\n}\n{\n  \"subject\": \"Maths\",\n  \"title\": \"Problem set 6\",\n  \"due\": \"2027-03-24\",\n  \"days_left\": 9\n}\n{\n  \"subject\": \"Operating Systems\",\n  \"title\": \"Lab record\",\n  \"due\": \"2027-04-02\",\n  \"days_"
+   ]
+  ],
+  "s": 3.0
+ },
+ {
+  "q": "Is my Operating Systems attendance below 75 percent today?",
+  "want": "yes",
+  "ok": true,
+  "reply": " ANSWER: yes",
+  "tools": [
+   [
+    "attendance",
+    {
+     "can_miss_next": 2,
+     "must_attend_next": 0,
+     "subject": "Operating Systems",
+     "went": 0,
+     "missed": 4,
+     "held": 12
+    },
+    "{\n  \"Data Structures\": {\n    \"went\": 26,\n    \"missed\": 3,\n    \"held\": 29,\n    \"percent\": 89.7,\n    \"can_miss_next\": 5,\n    \"must_attend_next\": 0\n  },\n  \"Machine Learning\": {\n    \"went\": 24,\n    \"missed\": 6,\n    \"held\": 30,\n    \"percent\": 80.0,\n    \"can_miss_next\": 2,\n    \"must_attend_next\": 0\n  },\n  \"Maths\": {\n    \"went\": 15,\n    \"missed\": 4,\n    \"held\": 19,\n    \"percent\": 78.9,\n    \"can_miss_next"
+   ]
+  ],
+  "s": 3.7
+ }
+]

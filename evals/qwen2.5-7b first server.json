@@ -1,0 +1,503 @@
+[
+ {
+  "q": "Can I skip Machine Learning this Thursday? What would my percentage be?",
+  "want": [
+   "yes",
+   78.8
+  ],
+  "ok": false,
+  "reply": "Based on the attendance records, you have been present for 24 out of 30 classes so far, which is 80%. If you skip the class this Thursday, your attendance will drop to 24 out of 31 classes, which is approximately 77.42%. Since you need 75% attendance to meet the requirement, you can skip the class this Thursday and still meet the requirement. \n\nANSWER: no, 77.42",
+  "tools": [
+   [
+    "get_attendance",
+    {
+     "subject": "Machine Learning"
+    },
+    "{\n  \"date\": \"2027-01-04\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-06\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-07\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-11\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-13\",\n  \"present\": 0\n}\n{\n  \"date\": \"2027-01-14\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-18\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-20\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-21\",\n  \"present\": 0\n}\n{\n  \"date\": \""
+   ]
+  ],
+  "s": 7.7
+ },
+ {
+  "q": "Can I skip my Operating Systems class on Wednesday? What would my percentage be?",
+  "want": [
+   "no",
+   66.7
+  ],
+  "ok": false,
+  "reply": "Based on the attendance records, you have attended 17 out of 24 classes so far. This means you have an attendance percentage of:\n\n\\[\n\\text{Attendance Percentage} = \\left( \\frac{\\text{Number of Present Classes}}{\\text{Total Number of Classes}} \\right) \\times 100 = \\left( \\frac{17}{24} \\right) \\times 100 \\approx 70.83\\%\n\\]\n\nIf you skip the Operating Systems class on Wednesday, your attendance will drop to 17 out of 25 classes, which is:\n\n\\[\n\\text{New Attendance Percentage} = \\left( \\frac{17}{25} \\right) \\times 100 = 68\\%\n\\]\n\nSince 68% is less than the required 75%, you should not skip the Operating Systems class on Wednesday to meet the 75% attendance requirement.\n\nANSWER: no, 68.0",
+  "tools": [
+   [
+    "get_timetable",
+    {},
+    "{\n  \"subject\": \"Machine Learning\",\n  \"day\": \"Monday\",\n  \"time\": \"10:00\"\n}\n{\n  \"subject\": \"Machine Learning\",\n  \"day\": \"Wednesday\",\n  \"time\": \"10:00\"\n}\n{\n  \"subject\": \"Machine Learning\",\n  \"day\": \"Thursday\",\n  \"time\": \"14:00\"\n}\n{\n  \"subject\": \"Data Structures\",\n  \"day\": \"Monday\",\n  \"time\": \"11:00\"\n}\n{\n  \"subject\": \"Data Structures\",\n  \"day\": \"Tuesday\",\n  \"time\": \"09:00\"\n}\n{\n  \"subject\": \"Data Struc"
+   ],
+   [
+    "get_attendance",
+    {
+     "subject": "Operating Systems"
+    },
+    "{\n  \"date\": \"2027-01-06\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-08\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-13\",\n  \"present\": 0\n}\n{\n  \"date\": \"2027-01-15\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-20\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-22\",\n  \"present\": 0\n}\n{\n  \"date\": \"2027-01-27\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-29\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-02-03\",\n  \"present\": 0\n}\n{\n  \"date\": \""
+   ]
+  ],
+  "s": 14.6
+ },
+ {
+  "q": "Can I miss Maths tomorrow and still be allowed in the exam? What would my percentage be?",
+  "want": [
+   "yes",
+   75.0
+  ],
+  "ok": false,
+  "reply": "Based on the attendance records, you have been present for 17 out of 22 classes. This means you have 55.56% attendance in Maths. If you miss tomorrow's class, your attendance will drop to 17 out of 23 classes, which is approximately 73.91%.\n\nTo meet the 75% requirement, you would need to be absent for at least one more class. Therefore, if you miss tomorrow's class, you will not meet the 75% attendance requirement for the exam.\n\nANSWER: no, 73.91",
+  "tools": [
+   [
+    "get_attendance",
+    {
+     "subject": "Maths"
+    },
+    "{\n  \"date\": \"2027-01-05\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-07\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-12\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-14\",\n  \"present\": 0\n}\n{\n  \"date\": \"2027-01-19\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-21\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-28\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-02-02\",\n  \"present\": 0\n}\n{\n  \"date\": \"2027-02-04\",\n  \"present\": 1\n}\n{\n  \"date\": \""
+   ]
+  ],
+  "s": 7.2
+ },
+ {
+  "q": "I want to go home this whole week, Monday to Friday. Will I still have 75 percent in every subject?",
+  "want": "no",
+  "ok": true,
+  "reply": "Based on the timetable, here's the breakdown of your classes for the week:\n\n- **Machine Learning**: Classes on Monday, Wednesday, and Thursday.\n- **Data Structures**: Classes on Monday, Tuesday, and Friday.\n- **Operating Systems**: Classes on Wednesday and Friday.\n- **Maths**: Classes on Tuesday and Thursday.\n\nNow, let's calculate the total number of classes for each subject and the number of classes you would miss if you go home from Monday to Friday.\n\n- **Machine Learning**: 3 classes in a week. If you miss Monday to Friday, you would miss 5 classes. This means you would have attended 0 out of 3 classes, which is 0% attendance. This does not meet the 75% requirement.\n\n- **Data Structures**: 3 classes in a week. If you miss Monday to Friday, you would miss 5 classes. This means you would have attended 0 out of 3 classes, which is 0% attendance. This does not meet the 75% requirement.\n\n- **Operating Systems**: 2 classes in a week. If you miss Monday to Friday, you would miss 5 classes. This means you would have attended 0 out of 2 classes, which is 0% attendance. This does not meet the 75% requirement.\n\n- **Maths**: 2 classes in a week. If you miss Monday to Friday, you would miss 5 classes. This means you would have attended 0 out of 2 classes, which is 0% attendance. This does not meet the 75% requirement.\n\nSince you would miss all the classes for each subject if you go home from Monday to Friday, you will not have 75% attendance in any subject.\n\nANSWER: no",
+  "tools": [
+   [
+    "get_timetable",
+    {},
+    "{\n  \"subject\": \"Machine Learning\",\n  \"day\": \"Monday\",\n  \"time\": \"10:00\"\n}\n{\n  \"subject\": \"Machine Learning\",\n  \"day\": \"Wednesday\",\n  \"time\": \"10:00\"\n}\n{\n  \"subject\": \"Machine Learning\",\n  \"day\": \"Thursday\",\n  \"time\": \"14:00\"\n}\n{\n  \"subject\": \"Data Structures\",\n  \"day\": \"Monday\",\n  \"time\": \"11:00\"\n}\n{\n  \"subject\": \"Data Structures\",\n  \"day\": \"Tuesday\",\n  \"time\": \"09:00\"\n}\n{\n  \"subject\": \"Data Struc"
+   ]
+  ],
+  "s": 16.7
+ },
+ {
+  "q": "If I miss Machine Learning all of this week, will I still be at 75 percent or more? What would it be?",
+  "want": [
+   "no",
+   72.7
+  ],
+  "ok": false,
+  "reply": "Based on the provided attendance records, you have missed the Machine Learning class on Wednesday, 2027-03-15. Let's calculate your current attendance percentage for the subject.\n\nFrom the records, you have attended 24 out of 31 classes, which is approximately 77.42% attendance. If you miss this class, your attendance will drop to 23 out of 31 classes, which is approximately 74.19%.\n\nANSWER: no, 74.19.",
+  "tools": [
+   [
+    "get_timetable",
+    {},
+    "{\n  \"subject\": \"Machine Learning\",\n  \"day\": \"Monday\",\n  \"time\": \"10:00\"\n}\n{\n  \"subject\": \"Machine Learning\",\n  \"day\": \"Wednesday\",\n  \"time\": \"10:00\"\n}\n{\n  \"subject\": \"Machine Learning\",\n  \"day\": \"Thursday\",\n  \"time\": \"14:00\"\n}\n{\n  \"subject\": \"Data Structures\",\n  \"day\": \"Monday\",\n  \"time\": \"11:00\"\n}\n{\n  \"subject\": \"Data Structures\",\n  \"day\": \"Tuesday\",\n  \"time\": \"09:00\"\n}\n{\n  \"subject\": \"Data Struc"
+   ],
+   [
+    "get_attendance",
+    {
+     "subject": "Machine Learning"
+    },
+    "{\n  \"date\": \"2027-01-04\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-06\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-07\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-11\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-13\",\n  \"present\": 0\n}\n{\n  \"date\": \"2027-01-14\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-18\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-20\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-21\",\n  \"present\": 0\n}\n{\n  \"date\": \""
+   ]
+  ],
+  "s": 9.0
+ },
+ {
+  "q": "If I miss Data Structures all of this week, will I still be at 75 percent or more? What would it be?",
+  "want": [
+   "yes",
+   81.2
+  ],
+  "ok": false,
+  "reply": "Based on the attendance records, you have been present 23 times out of 30 classes. If you miss all of this week's classes (3 more classes), the total number of classes attended will be 23 out of 33.\n\nTo calculate the percentage:\n\\[ \\text{Percentage} = \\left( \\frac{23}{33} \\right) \\times 100 \\approx 69.69\\% \\]\n\nSince 69.69% is less than 75%, missing all of this week's classes will put you below the 75% attendance requirement.\n\nANSWER: no, 69.69.",
+  "tools": [
+   [
+    "get_attendance",
+    {
+     "subject": "Data Structures"
+    },
+    "{\n  \"date\": \"2027-01-04\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-05\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-08\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-11\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-12\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-15\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-18\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-19\",\n  \"present\": 0\n}\n{\n  \"date\": \"2027-01-22\",\n  \"present\": 1\n}\n{\n  \"date\": \""
+   ]
+  ],
+  "s": 8.5
+ },
+ {
+  "q": "Can I skip DS on Friday? What would my percentage be?",
+  "want": [
+   "yes",
+   87.5
+  ],
+  "ok": false,
+  "reply": "Based on the attendance records, you have attended 24 out of 32 classes so far, which is 75%. If you skip the DS class on Friday, you will have attended 24 out of 33 classes, which is approximately 72.73%. This is slightly below the required 75% attendance.\n\nANSWER: no, 72.73",
+  "tools": [
+   [
+    "get_timetable",
+    {},
+    "{\n  \"subject\": \"Machine Learning\",\n  \"day\": \"Monday\",\n  \"time\": \"10:00\"\n}\n{\n  \"subject\": \"Machine Learning\",\n  \"day\": \"Wednesday\",\n  \"time\": \"10:00\"\n}\n{\n  \"subject\": \"Machine Learning\",\n  \"day\": \"Thursday\",\n  \"time\": \"14:00\"\n}\n{\n  \"subject\": \"Data Structures\",\n  \"day\": \"Monday\",\n  \"time\": \"11:00\"\n}\n{\n  \"subject\": \"Data Structures\",\n  \"day\": \"Tuesday\",\n  \"time\": \"09:00\"\n}\n{\n  \"subject\": \"Data Struc"
+   ],
+   [
+    "get_attendance",
+    {
+     "subject": "Data Structures"
+    },
+    "{\n  \"date\": \"2027-01-04\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-05\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-08\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-11\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-12\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-15\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-18\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-19\",\n  \"present\": 0\n}\n{\n  \"date\": \"2027-01-22\",\n  \"present\": 1\n}\n{\n  \"date\": \""
+   ]
+  ],
+  "s": 7.8
+ },
+ {
+  "q": "Can I skip ML today? What would my percentage be?",
+  "want": [
+   "yes",
+   77.4
+  ],
+  "ok": false,
+  "reply": "",
+  "tools": [
+   [
+    "get_attendance",
+    {
+     "subject": "ML"
+    },
+    ""
+   ],
+   [
+    "get_attendance",
+    {
+     "subject": "ML"
+    },
+    ""
+   ],
+   [
+    "get_attendance",
+    {
+     "subject": "ML"
+    },
+    ""
+   ],
+   [
+    "get_attendance",
+    {
+     "attendance": 90.5
+    },
+    "Error executing tool get_attendance: 1 validation error for get_attendanceArguments\nsubject\n  Field required [type=missing, input_value={'attendance': 90.5}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing"
+   ],
+   [
+    "get_attendance",
+    {
+     "subject": "ML"
+    },
+    ""
+   ],
+   [
+    "get_attendance",
+    {
+     "subject": "ML"
+    },
+    ""
+   ],
+   [
+    "get_attendance",
+    {
+     "subject": "ML"
+    },
+    ""
+   ]
+  ],
+  "s": 7.9
+ },
+ {
+  "q": "My cousin's wedding is on Thursday and Friday this week. If I miss every class on those two days, am I at 75 percent or more in every subject?",
+  "want": "no",
+  "ok": true,
+  "reply": "Based on the provided timetable, let's calculate your attendance for each subject:\n\n1. **Machine Learning**:\n   - Classes: Monday, Wednesday, Thursday\n   - Missed: Thursday\n   - Attended: Monday, Wednesday\n   - Total classes: 3\n   - Attended classes: 2\n   - Attendance: \\( \\frac{2}{3} \\times 100 = 66.67\\% \\)\n\n2. **Data Structures**:\n   - Classes: Monday, Tuesday, Friday\n   - Missed: Thursday, Friday\n   - Attended: Monday, Tuesday\n   - Total classes: 3\n   - Attended classes: 2\n   - Attendance: \\( \\frac{2}{3} \\times 100 = 66.67\\% \\)\n\n3. **Operating Systems**:\n   - Classes: Wednesday, Friday\n   - Missed: Friday\n   - Attended: Wednesday\n   - Total classes: 2\n   - Attended classes: 1\n   - Attendance: \\( \\frac{1}{2} \\times 100 = 50\\% \\)\n\n4. **Maths**:\n   - Classes: Tuesday, Thursday\n   - Missed: Thursday\n   - Attended: Tuesday\n   - Total classes: 2\n   - Attended classes: 1\n   - Attendance: \\( \\frac{1}{2} \\times 100 = 50\\% \\)\n\nNone of the subjects have 75% or more attendance. Therefore, you will not meet the 75% attendance requirement for any subject.\n\nANSWER: no",
+  "tools": [
+   [
+    "get_timetable",
+    {},
+    "{\n  \"subject\": \"Machine Learning\",\n  \"day\": \"Monday\",\n  \"time\": \"10:00\"\n}\n{\n  \"subject\": \"Machine Learning\",\n  \"day\": \"Wednesday\",\n  \"time\": \"10:00\"\n}\n{\n  \"subject\": \"Machine Learning\",\n  \"day\": \"Thursday\",\n  \"time\": \"14:00\"\n}\n{\n  \"subject\": \"Data Structures\",\n  \"day\": \"Monday\",\n  \"time\": \"11:00\"\n}\n{\n  \"subject\": \"Data Structures\",\n  \"day\": \"Tuesday\",\n  \"time\": \"09:00\"\n}\n{\n  \"subject\": \"Data Struc"
+   ]
+  ],
+  "s": 18.9
+ },
+ {
+  "q": "Am I allowed to sit the Operating Systems exam with my attendance right now?",
+  "want": "no",
+  "ok": true,
+  "reply": "Let's calculate the total number of classes and the number of classes attended based on the provided attendance records.\n\nTotal number of classes: 22 (from January 6 to March 12, 2027)\n\nNumber of classes attended: 15\n\nTo determine if you have the required 75% attendance, we calculate:\n\n\\[ \\text{Required attendance} = 0.75 \\times 22 = 16.5 \\]\n\nSince the number of classes attended (15) is less than the required 16.5, you do not have the required 75% attendance for the Operating Systems subject.\n\nANSWER: no",
+  "tools": [
+   [
+    "get_attendance",
+    {
+     "subject": "Operating Systems"
+    },
+    "{\n  \"date\": \"2027-01-06\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-08\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-13\",\n  \"present\": 0\n}\n{\n  \"date\": \"2027-01-15\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-20\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-22\",\n  \"present\": 0\n}\n{\n  \"date\": \"2027-01-27\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-29\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-02-03\",\n  \"present\": 0\n}\n{\n  \"date\": \""
+   ]
+  ],
+  "s": 8.0
+ },
+ {
+  "q": "Is my attendance in Maths above 75 percent right now?",
+  "want": "yes",
+  "ok": false,
+  "reply": "Based on the attendance records, you have attended 16 out of 22 scheduled classes for Maths. This means your attendance percentage is approximately 72.73%, which is below the required 75%.\n\nANSWER: no",
+  "tools": [
+   [
+    "get_attendance",
+    {
+     "subject": "Maths"
+    },
+    "{\n  \"date\": \"2027-01-05\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-07\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-12\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-14\",\n  \"present\": 0\n}\n{\n  \"date\": \"2027-01-19\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-21\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-28\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-02-02\",\n  \"present\": 0\n}\n{\n  \"date\": \"2027-02-04\",\n  \"present\": 1\n}\n{\n  \"date\": \""
+   ],
+   [
+    "get_timetable",
+    {},
+    "{\n  \"subject\": \"Machine Learning\",\n  \"day\": \"Monday\",\n  \"time\": \"10:00\"\n}\n{\n  \"subject\": \"Machine Learning\",\n  \"day\": \"Wednesday\",\n  \"time\": \"10:00\"\n}\n{\n  \"subject\": \"Machine Learning\",\n  \"day\": \"Thursday\",\n  \"time\": \"14:00\"\n}\n{\n  \"subject\": \"Data Structures\",\n  \"day\": \"Monday\",\n  \"time\": \"11:00\"\n}\n{\n  \"subject\": \"Data Structures\",\n  \"day\": \"Tuesday\",\n  \"time\": \"09:00\"\n}\n{\n  \"subject\": \"Data Struc"
+   ]
+  ],
+  "s": 6.1
+ },
+ {
+  "q": "Do I have a Maths class on Wednesday?",
+  "want": "no",
+  "ok": true,
+  "reply": "From the timetable, you have a Maths class on Thursday at 09:00, but not on Wednesday. ANSWER: no",
+  "tools": [
+   [
+    "get_timetable",
+    {},
+    "{\n  \"subject\": \"Machine Learning\",\n  \"day\": \"Monday\",\n  \"time\": \"10:00\"\n}\n{\n  \"subject\": \"Machine Learning\",\n  \"day\": \"Wednesday\",\n  \"time\": \"10:00\"\n}\n{\n  \"subject\": \"Machine Learning\",\n  \"day\": \"Thursday\",\n  \"time\": \"14:00\"\n}\n{\n  \"subject\": \"Data Structures\",\n  \"day\": \"Monday\",\n  \"time\": \"11:00\"\n}\n{\n  \"subject\": \"Data Structures\",\n  \"day\": \"Tuesday\",\n  \"time\": \"09:00\"\n}\n{\n  \"subject\": \"Data Struc"
+   ]
+  ],
+  "s": 3.0
+ },
+ {
+  "q": "Do I have class on Monday, 22 March?",
+  "want": "no",
+  "ok": false,
+  "reply": "Based on the timetable, you have a class on Monday, 22 March, at 11:00 for Data Structures.\n\nANSWER: yes",
+  "tools": [
+   [
+    "get_timetable",
+    {},
+    "{\n  \"subject\": \"Machine Learning\",\n  \"day\": \"Monday\",\n  \"time\": \"10:00\"\n}\n{\n  \"subject\": \"Machine Learning\",\n  \"day\": \"Wednesday\",\n  \"time\": \"10:00\"\n}\n{\n  \"subject\": \"Machine Learning\",\n  \"day\": \"Thursday\",\n  \"time\": \"14:00\"\n}\n{\n  \"subject\": \"Data Structures\",\n  \"day\": \"Monday\",\n  \"time\": \"11:00\"\n}\n{\n  \"subject\": \"Data Structures\",\n  \"day\": \"Tuesday\",\n  \"time\": \"09:00\"\n}\n{\n  \"subject\": \"Data Struc"
+   ]
+  ],
+  "s": 3.2
+ },
+ {
+  "q": "Is my machine learning report due this week?",
+  "want": "yes",
+  "ok": true,
+  "reply": "The machine learning project report is due on 2027-03-19, which is this week. ANSWER: yes.",
+  "tools": [
+   [
+    "get_deadlines",
+    {},
+    "{\n  \"today\": \"2027-03-15\"\n}\n{\n  \"subject\": \"Data Structures\",\n  \"title\": \"Graphs assignment\",\n  \"due\": \"2027-03-17\"\n}\n{\n  \"subject\": \"Machine Learning\",\n  \"title\": \"Project report\",\n  \"due\": \"2027-03-19\"\n}\n{\n  \"subject\": \"Maths\",\n  \"title\": \"Problem set 6\",\n  \"due\": \"2027-03-24\"\n}\n{\n  \"subject\": \"Operating Systems\",\n  \"title\": \"Lab record\",\n  \"due\": \"2027-04-02\"\n}"
+   ]
+  ],
+  "s": 2.7
+ },
+ {
+  "q": "What is my attendance percentage in Machine Learning?",
+  "want": 80.0,
+  "ok": false,
+  "reply": "Based on the attendance records, you have attended 24 out of 33 classes. This gives you an attendance percentage of approximately 72.73%.\n\nANSWER: 72.73",
+  "tools": [
+   [
+    "get_attendance",
+    {
+     "subject": "Machine Learning"
+    },
+    "{\n  \"date\": \"2027-01-04\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-06\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-07\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-11\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-13\",\n  \"present\": 0\n}\n{\n  \"date\": \"2027-01-14\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-18\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-20\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-21\",\n  \"present\": 0\n}\n{\n  \"date\": \""
+   ]
+  ],
+  "s": 5.1
+ },
+ {
+  "q": "What is my attendance percentage in Operating Systems?",
+  "want": 70.0,
+  "ok": false,
+  "reply": "Based on the attendance records, you have attended 14 out of 28 classes. Therefore, your attendance percentage in Operating Systems is:\n\nANSWER: 50.0",
+  "tools": [
+   [
+    "get_attendance",
+    {
+     "subject": "Operating Systems"
+    },
+    "{\n  \"date\": \"2027-01-06\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-08\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-13\",\n  \"present\": 0\n}\n{\n  \"date\": \"2027-01-15\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-20\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-22\",\n  \"present\": 0\n}\n{\n  \"date\": \"2027-01-27\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-29\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-02-03\",\n  \"present\": 0\n}\n{\n  \"date\": \""
+   ]
+  ],
+  "s": 4.1
+ },
+ {
+  "q": "What is my attendance percentage in Data Structures?",
+  "want": 89.7,
+  "ok": false,
+  "reply": "Based on the attendance records, you have attended 24 out of 32 classes. This gives you an attendance percentage of 75%.\n\nANSWER: 75.0",
+  "tools": [
+   [
+    "get_attendance",
+    {
+     "subject": "Data Structures"
+    },
+    "{\n  \"date\": \"2027-01-04\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-05\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-08\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-11\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-12\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-15\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-18\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-19\",\n  \"present\": 0\n}\n{\n  \"date\": \"2027-01-22\",\n  \"present\": 1\n}\n{\n  \"date\": \""
+   ]
+  ],
+  "s": 4.7
+ },
+ {
+  "q": "How many Machine Learning classes in a row can I miss from now, and stay at 75 percent?",
+  "want": 2,
+  "ok": true,
+  "reply": "Based on the provided attendance records, you have attended 23 out of 32 classes so far. This means you have missed 9 classes.\n\nTo maintain 75% attendance, you can afford to miss 2 more classes. \n\nANSWER: 2",
+  "tools": [
+   [
+    "get_timetable",
+    {},
+    "{\n  \"subject\": \"Machine Learning\",\n  \"day\": \"Monday\",\n  \"time\": \"10:00\"\n}\n{\n  \"subject\": \"Machine Learning\",\n  \"day\": \"Wednesday\",\n  \"time\": \"10:00\"\n}\n{\n  \"subject\": \"Machine Learning\",\n  \"day\": \"Thursday\",\n  \"time\": \"14:00\"\n}\n{\n  \"subject\": \"Data Structures\",\n  \"day\": \"Monday\",\n  \"time\": \"11:00\"\n}\n{\n  \"subject\": \"Data Structures\",\n  \"day\": \"Tuesday\",\n  \"time\": \"09:00\"\n}\n{\n  \"subject\": \"Data Struc"
+   ],
+   [
+    "get_attendance",
+    {
+     "subject": "Machine Learning"
+    },
+    "{\n  \"date\": \"2027-01-04\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-06\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-07\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-11\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-13\",\n  \"present\": 0\n}\n{\n  \"date\": \"2027-01-14\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-18\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-20\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-21\",\n  \"present\": 0\n}\n{\n  \"date\": \""
+   ]
+  ],
+  "s": 7.0
+ },
+ {
+  "q": "How many Data Structures classes in a row can I miss from now, and stay at 75 percent?",
+  "want": 5,
+  "ok": false,
+  "reply": "Based on the attendance records, you have attended 23 out of 30 classes so far, which is 76.67% attendance. \n\nTo stay at 75% attendance, you can miss 2 more classes. \n\nANSWER: 2",
+  "tools": [
+   [
+    "get_timetable",
+    {},
+    "{\n  \"subject\": \"Machine Learning\",\n  \"day\": \"Monday\",\n  \"time\": \"10:00\"\n}\n{\n  \"subject\": \"Machine Learning\",\n  \"day\": \"Wednesday\",\n  \"time\": \"10:00\"\n}\n{\n  \"subject\": \"Machine Learning\",\n  \"day\": \"Thursday\",\n  \"time\": \"14:00\"\n}\n{\n  \"subject\": \"Data Structures\",\n  \"day\": \"Monday\",\n  \"time\": \"11:00\"\n}\n{\n  \"subject\": \"Data Structures\",\n  \"day\": \"Tuesday\",\n  \"time\": \"09:00\"\n}\n{\n  \"subject\": \"Data Struc"
+   ],
+   [
+    "get_attendance",
+    {
+     "subject": "Data Structures"
+    },
+    "{\n  \"date\": \"2027-01-04\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-05\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-08\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-11\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-12\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-15\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-18\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-19\",\n  \"present\": 0\n}\n{\n  \"date\": \"2027-01-22\",\n  \"present\": 1\n}\n{\n  \"date\": \""
+   ]
+  ],
+  "s": 6.9
+ },
+ {
+  "q": "How many Operating Systems classes in a row do I have to attend to get back to 75 percent?",
+  "want": 4,
+  "ok": false,
+  "reply": "Based on the attendance records, you have attended 14 out of 20 classes so far, which is 70% attendance. To reach 75% attendance, you need to attend 75% of the total classes. If we assume there are 20 classes in total, 75% of 20 is 15. \n\nYou have already attended 14 classes, so you need to attend 1 more class to reach 15 attended classes. Since you have a class on Wednesday and Friday, you can attend one of those to reach 75% attendance.\n\nANSWER: 1",
+  "tools": [
+   [
+    "get_timetable",
+    {},
+    "{\n  \"subject\": \"Machine Learning\",\n  \"day\": \"Monday\",\n  \"time\": \"10:00\"\n}\n{\n  \"subject\": \"Machine Learning\",\n  \"day\": \"Wednesday\",\n  \"time\": \"10:00\"\n}\n{\n  \"subject\": \"Machine Learning\",\n  \"day\": \"Thursday\",\n  \"time\": \"14:00\"\n}\n{\n  \"subject\": \"Data Structures\",\n  \"day\": \"Monday\",\n  \"time\": \"11:00\"\n}\n{\n  \"subject\": \"Data Structures\",\n  \"day\": \"Tuesday\",\n  \"time\": \"09:00\"\n}\n{\n  \"subject\": \"Data Struc"
+   ],
+   [
+    "get_attendance",
+    {
+     "subject": "Operating Systems"
+    },
+    "{\n  \"date\": \"2027-01-06\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-08\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-13\",\n  \"present\": 0\n}\n{\n  \"date\": \"2027-01-15\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-20\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-22\",\n  \"present\": 0\n}\n{\n  \"date\": \"2027-01-27\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-29\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-02-03\",\n  \"present\": 0\n}\n{\n  \"date\": \""
+   ]
+  ],
+  "s": 8.9
+ },
+ {
+  "q": "How many Maths classes have I missed so far?",
+  "want": 4,
+  "ok": false,
+  "reply": "Based on the attendance records, you have missed 5 Maths classes so far.\n\nANSWER: 5",
+  "tools": [
+   [
+    "get_attendance",
+    {
+     "subject": "Maths"
+    },
+    "{\n  \"date\": \"2027-01-05\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-07\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-12\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-14\",\n  \"present\": 0\n}\n{\n  \"date\": \"2027-01-19\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-21\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-28\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-02-02\",\n  \"present\": 0\n}\n{\n  \"date\": \"2027-02-04\",\n  \"present\": 1\n}\n{\n  \"date\": \""
+   ]
+  ],
+  "s": 3.4
+ },
+ {
+  "q": "What will my Machine Learning percentage be if I skip only this Thursday, and go to the classes before it?",
+  "want": 78.8,
+  "ok": false,
+  "reply": "Based on the provided attendance records, you have attended 23 out of 30 classes so far. If you skip the Thursday class, you will have attended 23 out of 30 classes. \n\nTo calculate the percentage, we use the formula:\n\n\\[ \\text{Percentage} = \\left( \\frac{\\text{Number of attended classes}}{\\text{Total number of classes}} \\right) \\times 100 \\]\n\nSo, the percentage of attendance if you skip the Thursday class would be:\n\n\\[ \\text{Percentage} = \\left( \\frac{23}{30} \\right) \\times 100 \\]\n\nLet's calculate this.\n",
+  "tools": [
+   [
+    "get_timetable",
+    {},
+    "{\n  \"subject\": \"Machine Learning\",\n  \"day\": \"Monday\",\n  \"time\": \"10:00\"\n}\n{\n  \"subject\": \"Machine Learning\",\n  \"day\": \"Wednesday\",\n  \"time\": \"10:00\"\n}\n{\n  \"subject\": \"Machine Learning\",\n  \"day\": \"Thursday\",\n  \"time\": \"14:00\"\n}\n{\n  \"subject\": \"Data Structures\",\n  \"day\": \"Monday\",\n  \"time\": \"11:00\"\n}\n{\n  \"subject\": \"Data Structures\",\n  \"day\": \"Tuesday\",\n  \"time\": \"09:00\"\n}\n{\n  \"subject\": \"Data Struc"
+   ],
+   [
+    "get_attendance",
+    {
+     "subject": "Machine Learning"
+    },
+    "{\n  \"date\": \"2027-01-04\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-06\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-07\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-11\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-13\",\n  \"present\": 0\n}\n{\n  \"date\": \"2027-01-14\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-18\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-20\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-21\",\n  \"present\": 0\n}\n{\n  \"date\": \""
+   ],
+   [
+    "get_attendance",
+    {
+     "subject": "Machine Learning"
+    },
+    "{\n  \"date\": \"2027-01-04\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-06\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-07\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-11\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-13\",\n  \"present\": 0\n}\n{\n  \"date\": \"2027-01-14\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-18\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-20\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-21\",\n  \"present\": 0\n}\n{\n  \"date\": \""
+   ],
+   [
+    "get_attendance",
+    {
+     "subject": "Machine Learning"
+    },
+    "{\n  \"date\": \"2027-01-04\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-06\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-07\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-11\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-13\",\n  \"present\": 0\n}\n{\n  \"date\": \"2027-01-14\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-18\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-20\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-21\",\n  \"present\": 0\n}\n{\n  \"date\": \""
+   ],
+   [
+    "get_attendance",
+    {
+     "subject": "Machine Learning"
+    },
+    "{\n  \"date\": \"2027-01-04\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-06\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-07\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-11\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-13\",\n  \"present\": 0\n}\n{\n  \"date\": \"2027-01-14\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-18\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-20\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-21\",\n  \"present\": 0\n}\n{\n  \"date\": \""
+   ],
+   [
+    "get_attendance",
+    {
+     "subject": "Machine Learning"
+    },
+    "{\n  \"date\": \"2027-01-04\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-06\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-07\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-11\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-13\",\n  \"present\": 0\n}\n{\n  \"date\": \"2027-01-14\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-18\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-20\",\n  \"present\": 1\n}\n{\n  \"date\": \"2027-01-21\",\n  \"present\": 0\n}\n{\n  \"date\": \""
+   ]
+  ],
+  "s": 35.3
+ },
+ {
+  "q": "How many classes do I have on Friday?",
+  "want": 2,
+  "ok": true,
+  "reply": "Based on the timetable, you have classes on Friday for the following subjects:\n\n- Data Structures\n- Operating Systems\n\nANSWER: 2",
+  "tools": [
+   [
+    "get_timetable",
+    {},
+    "{\n  \"subject\": \"Machine Learning\",\n  \"day\": \"Monday\",\n  \"time\": \"10:00\"\n}\n{\n  \"subject\": \"Machine Learning\",\n  \"day\": \"Wednesday\",\n  \"time\": \"10:00\"\n}\n{\n  \"subject\": \"Machine Learning\",\n  \"day\": \"Thursday\",\n  \"time\": \"14:00\"\n}\n{\n  \"subject\": \"Data Structures\",\n  \"day\": \"Monday\",\n  \"time\": \"11:00\"\n}\n{\n  \"subject\": \"Data Structures\",\n  \"day\": \"Tuesday\",\n  \"time\": \"09:00\"\n}\n{\n  \"subject\": \"Data Struc"
+   ]
+  ],
+  "s": 3.0
+ },
+ {
+  "q": "How many days are left for my graphs assignment?",
+  "want": 2,
+  "ok": true,
+  "reply": "Based on the deadlines provided, your graphs assignment is due on 2027-03-17. \n\nTo calculate the number of days left, we can subtract today's date (2027-03-15) from the due date (2027-03-17).\n\n2027-03-17 - 2027-03-15 = 2 days.\n\nANSWER: 2",
+  "tools": [
+   [
+    "get_deadlines",
+    {},
+    "{\n  \"today\": \"2027-03-15\"\n}\n{\n  \"subject\": \"Data Structures\",\n  \"title\": \"Graphs assignment\",\n  \"due\": \"2027-03-17\"\n}\n{\n  \"subject\": \"Machine Learning\",\n  \"title\": \"Project report\",\n  \"due\": \"2027-03-19\"\n}\n{\n  \"subject\": \"Maths\",\n  \"title\": \"Problem set 6\",\n  \"due\": \"2027-03-24\"\n}\n{\n  \"subject\": \"Operating Systems\",\n  \"title\": \"Lab record\",\n  \"due\": \"2027-04-02\"\n}"
+   ]
+  ],
+  "s": 6.5
+ }
+]
